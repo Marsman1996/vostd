@@ -182,6 +182,7 @@ name = "int-to-c-enum"
 version = "0.2.0"
 dependencies = [
  "int-to-c-enum-derive",
+ "vstd",
 ]
 
 [[package]]

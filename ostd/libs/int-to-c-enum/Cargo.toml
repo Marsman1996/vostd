@@ -11,6 +11,7 @@ edition.workspace = true
 
 [dependencies]
 int-to-c-enum-derive = { workspace = true, optional = true }
+vstd.workspace = true
 
 [features]
 default = ["derive"]
@@ -18,3 +19,6 @@ derive = ["int-to-c-enum-derive"]
 
 [lints]
 workspace = true
+
+[package.metadata.verus]
+verify = true

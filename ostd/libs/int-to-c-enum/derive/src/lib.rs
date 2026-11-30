@@ -153,6 +153,7 @@ fn fn_body_tokens(
         let variant_ident = &variant.ident;
         let discriminant_ident = format_ident!("__TRY_FROM_INT_DISCRIMINANT_{}", index);
         discriminant_consts.append_all(quote!(
+            #[verus_spec(ensures #discriminant_ident == verus_exec_expr!(#ident::#variant_ident as #repr))]
             const #discriminant_ident: #repr = #ident::#variant_ident as #repr;
         ));
         match_arms.append_all(quote!(
@@ -165,6 +166,7 @@ fn fn_body_tokens(
         // Otherwise, they could shadow names in the caller's `error_value` or
         // `error_fn` expression and silently change the returned error.
         {
+            use ::vstd::prelude::{verus_exec_expr, verus_spec};
             #discriminant_consts
             match #param {
                 #match_arms
