@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795003423119,
+  "lastUpdate": 1796030137748,
   "repoUrl": "https://github.com/Marsman1996/vostd",
   "entries": {
     "verify-perf": [
@@ -11106,6 +11106,96 @@ window.BENCHMARK_DATA = {
             "value": 1106099,
             "unit": "rlimit",
             "extra": "smt-run=265ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "lqliuyuwei@outlook.com",
+            "name": "Marsman1996",
+            "username": "Marsman1996"
+          },
+          "committer": {
+            "email": "lqliuyuwei@outlook.com",
+            "name": "Marsman1996",
+            "username": "Marsman1996"
+          },
+          "distinct": false,
+          "id": "4ccfa10757a386f95aa52b0b1ea421213484823d",
+          "message": "ci: fail on redundant imports and unnecessary qualifications",
+          "timestamp": "2026-11-30T16:50:39+08:00",
+          "tree_id": "323430021fe8d8dde78596eb2160b16051dce1e3",
+          "url": "https://github.com/Marsman1996/vostd/commit/4ccfa10757a386f95aa52b0b1ea421213484823d"
+        },
+        "date": 1796030137369,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "total rlimit",
+            "value": 1087894902,
+            "unit": "rlimit",
+            "extra": "verified=4892 errors=0 smt-run=296,717ms wall=219,079ms"
+          },
+          {
+            "name": "rlimit: mm::page_table::cursor",
+            "value": 379923467,
+            "unit": "rlimit",
+            "extra": "smt-run=117,854ms"
+          },
+          {
+            "name": "rlimit: specs::mm::page_table::cursor::cursor_steps",
+            "value": 140956232,
+            "unit": "rlimit",
+            "extra": "smt-run=34,650ms"
+          },
+          {
+            "name": "rlimit: specs::mm::page_table::cursor::mapping_set_lemmas",
+            "value": 61974034,
+            "unit": "rlimit",
+            "extra": "smt-run=18,375ms"
+          },
+          {
+            "name": "rlimit: std_specs::bits",
+            "value": 25123617,
+            "unit": "rlimit",
+            "extra": "smt-run=3,119ms"
+          },
+          {
+            "name": "rlimit: seq_lib",
+            "value": 8696581,
+            "unit": "rlimit",
+            "extra": "smt-run=1,915ms"
+          },
+          {
+            "name": "rlimit: arithmetic::div_mod",
+            "value": 7914703,
+            "unit": "rlimit",
+            "extra": "smt-run=1,540ms"
+          },
+          {
+            "name": "rlimit: temporal_logic::rules",
+            "value": 3166116,
+            "unit": "rlimit",
+            "extra": "smt-run=780ms"
+          },
+          {
+            "name": "rlimit: bits",
+            "value": 2028088,
+            "unit": "rlimit",
+            "extra": "smt-run=610ms"
+          },
+          {
+            "name": "rlimit: ghost_tree",
+            "value": 1910601,
+            "unit": "rlimit",
+            "extra": "smt-run=646ms"
+          },
+          {
+            "name": "rlimit: inferred_initializers",
+            "value": 1158628,
+            "unit": "rlimit",
+            "extra": "smt-run=329ms"
           }
         ]
       }
